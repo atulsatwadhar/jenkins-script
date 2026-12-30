@@ -4,7 +4,7 @@ pipeline {
     stages {
          stage('Pull') {
             steps {
-                https://github.com/atulsatwadhar/job_pull_repo2.git
+                git branch: 'main', url: 'https://github.com/atulsatwadhar/jenkins-script.git'
             }
          }
         stage('Build') {
